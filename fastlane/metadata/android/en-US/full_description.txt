@@ -1,0 +1,12 @@
+Set alarms based on keywords in your calendar events.
+
+Create a rule once, for example "30 minutes before any event containing Night shift" or "21:00 the day before any Deadline", and the app handles the rest. Synced Google Calendar events are included.
+
+- Keyword substring or regex matching on title, description, or location
+- Offset mode (minutes before/after start) and fixed-time mode (same day / day before)
+- Weekday and event start-time filters
+- Per-calendar toggles, alarm sound, vibration, snooze
+- Upcoming alarms list
+- Calendar data never leaves your device
+
+The free version shows ads.

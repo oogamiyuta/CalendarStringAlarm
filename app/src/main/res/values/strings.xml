@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calendar Keyword Alarm</string>
+    <string name="tab_rules">Rules</string>
+    <string name="tab_upcoming">Upcoming</string>
+    <string name="tab_calendars">Calendars</string>
+    <string name="tab_settings">Settings</string>
+    <string name="add_rule">Add rule</string>
+    <string name="edit_rule">Edit rule</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="rule_name">Rule name</string>
+    <string name="keyword">Keyword</string>
+    <string name="use_regex">Use regular expression</string>
+    <string name="match_title">Title</string>
+    <string name="match_description">Description</string>
+    <string name="match_location">Location</string>
+    <string name="time_mode_offset">Minutes before/after start</string>
+    <string name="time_mode_fixed">Fixed time of day</string>
+    <string name="offset_minutes">Offset minutes (negative = before)</string>
+    <string name="fixed_day_same">Same day</string>
+    <string name="fixed_day_before">Day before</string>
+    <string name="fixed_hour">Hour (0-23)</string>
+    <string name="fixed_minute">Minute (0-59)</string>
+    <string name="weekdays">Weekdays (none selected = every day)</string>
+    <string name="event_time_filter">Only events starting in this time range</string>
+    <string name="from_hour">From hour</string>
+    <string name="to_hour">To hour</string>
+    <string name="vibrate">Vibrate</string>
+    <string name="snooze_minutes">Snooze minutes</string>
+    <string name="snooze_max">Max snoozes</string>
+    <string name="pick_sound">Alarm sound</string>
+    <string name="sound_default">Default alarm sound</string>
+    <string name="enabled">Enabled</string>
+    <string name="no_rules">No rules yet. Add one to get started.</string>
+    <string name="no_upcoming">No upcoming alarms.</string>
+    <string name="need_calendar_permission">Calendar permission is needed to read your events.</string>
+    <string name="grant_permission">Grant permission</string>
+    <string name="exact_alarm_needed">Exact alarm permission is off. Alarms may be delayed.</string>
+    <string name="open_settings">Open settings</string>
+    <string name="alarm_title">Alarm</string>
+    <string name="stop">Stop</string>
+    <string name="snooze">Snooze</string>
+    <string name="settings_privacy">Calendar data never leaves this device.</string>
+    <string name="settings_ads">This free version shows ads.</string>
+    <string name="invalid_regex">Invalid regular expression.</string>
+    <string name="keyword_required">Keyword is required.</string>
+</resources>

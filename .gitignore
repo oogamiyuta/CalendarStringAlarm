@@ -1,0 +1,16 @@
+*.iml
+.gradle/
+.kotlin/
+local.properties
+keystore.properties
+*.jks
+*.keystore
+/build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+publish.log
+publish.ps1
+register-publish.ps1
+artifacts/
